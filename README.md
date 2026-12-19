@@ -1,68 +1,57 @@
-## 👋 Hi there, I'm Huy Nguyen
+## 👋 Hi, I'm Nguyễn Gia Huy
 
-I'm a passionate software developer from Vietnam 🇻🇳
-with a strong interest in backend development, database design
-and building scalable applications.
+I'm an Information Technology student at **Saigon University** in Ho Chi Minh City, Vietnam 🇻🇳. I'm looking for a **.NET Backend Developer Internship**.
 
-- 🔭 Currently working on personal projects
-- 🌱 Learning Backend Development and System Design
-- 💡 Interested in Clean Architecture and SOLID principles
-- 🎯 Looking for internship and fresher opportunities
+I build APIs with C# and ASP.NET Core. Two problems I've worked on are keeping checkout safe when requests arrive twice and loading a social feed without querying the database for every post.
 
----
+[LinkedIn](https://www.linkedin.com/in/nguyengiahuy512/) · [GitHub repositories](https://github.com/NguynGHuy?tab=repositories)
 
-## 📚 Languages and Tools
+## 🛠️ Languages & tools
 
-### Programming Languages
+<img src="https://skillicons.dev/icons?i=cs,dotnet,mysql,js,ts,react,git,github,postman&perline=9" alt="C#, .NET, MySQL, JavaScript, TypeScript, React, Git, GitHub and Postman" />
 
-<img src="https://skillicons.dev/icons?i=java,cs,js,python,cpp" />
+| Area | Skills |
+| --- | --- |
+| Backend | C#, ASP.NET Core Web API, REST, SignalR, dependency injection, async/await |
+| Data | SQL, SQL Server, MySQL, Entity Framework Core, LINQ |
+| API security | JWT authentication, role-based authorization, resource ownership checks |
+| Reliability & performance | Transactions, row locking, idempotency, query optimization |
+| Frontend & tools | React, TypeScript, JavaScript, Git, GitHub, Postman |
 
-### Backend Development
+## 🚀 Featured projects
 
-<img src="https://skillicons.dev/icons?i=spring,dotnet,nodejs" />
+### [Foodie](https://github.com/NguynGHuy/food-ordering-system) · Online food ordering
 
-### Frontend Development
+**Full-stack developer** · ASP.NET Core · EF Core · MySQL · SignalR · React · TypeScript
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+- Made checkout idempotent using transactions and row locks. In a local test, two simultaneous requests and one retry produced **one order and one simulated wallet debit**.
+- Enforced role and ownership checks so customers could only access their own orders and restaurants could only manage orders assigned to them.
+- Combined five restaurant dashboard metrics into a single EF Core query.
 
-### Database
+[Checkout idempotency code](https://github.com/NguynGHuy/food-ordering-system/blob/main/DatMonAnOnline.API/Services/IdempotencyStore.cs) · [Live demo](https://foodie-fawn-eta.vercel.app/)
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+### [InteractHub](https://github.com/NguynGHuy/InteractHub) · Social network for students
 
-### Tools
+**Backend developer** · ASP.NET Core · EF Core · SQL Server · LINQ · SignalR
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,visualstudio,idea" />
+- Built REST endpoints for authentication, feeds, comments and likes.
+- Removed N+1 queries for comment and share counts by grouping records by post ID and looking up the totals in dictionaries.
+- Measured feed response times locally at **30–40 ms for 10 posts** and **about 130 ms for 500 posts**.
 
----
+[Feed query code](https://github.com/NguynGHuy/InteractHub/blob/main/InteractHub.API/Controllers/PostsController.cs)
 
-## 🔥 Streak Stats
+### More team projects
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [Smart School Bus Tracking](https://github.com/NguynGHuy/Smart-Bus-Tracking-System) | Tracks school buses and manages routes, stops and schedules. | Node.js, Express, SQL Server, sessions |
+| [University Admissions](https://github.com/NguynGHuy/QuanLyTuyenSinh) | Manages applicant records, program preferences and admission scores. | Java, Hibernate, MySQL, Maven |
 
----
+<details>
+<summary><strong>📊 GitHub activity & streak</strong></summary>
 
-## 💻 GitHub Profile Stats
+![Contribution streak](https://streak-stats.demolab.com/?user=NguynGHuy&theme=transparent&hide_border=true)
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+![Recent contributions](https://github-readme-activity-graph.vercel.app/graph?username=NguynGHuy&theme=github-compact&hide_border=true&area=true)
 
----
-
-## ⚡ Recent GitHub Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" />
-
----
-
-## 🤝 Connect with me
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://skillicons.dev/icons?i=gmail" />
-</a>
+</details>
