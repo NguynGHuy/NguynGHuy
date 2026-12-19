@@ -52,6 +52,6 @@ I build APIs with C# and ASP.NET Core. Two problems I've worked on are keeping c
 
 ![Contribution streak](https://streak-stats.demolab.com/?user=NguynGHuy&theme=transparent&hide_border=true)
 
-![Recent contributions](https://github-readme-activity-graph.vercel.app/graph?username=NguynGHuy&theme=github-compact&hide_border=true&area=true)
+![Recent contributions](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NguynGHuy&theme=github-compact&hide_border=true&area=true)
 
 </details>
